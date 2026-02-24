@@ -18,25 +18,25 @@ Los siguientes archivos deben estar ubicados en la misma carpeta:
 3. Ejecutar el programa
 python3 AutomataFinDeterminista.py intro.txt
 4. Salida Esperada
-+ -> SUMA
-++ -> INCREMENTA
-A -> IDENTIFICADOR
-Hola123 -> IDENTIFICADOR
-a1 -> NO ACEPTA
-++B -> NO ACEPTA
-Z9 -> IDENTIFICADOR
-MANI -> IDENTIFICADOR
-Mich1 -> IDENTIFICADOR
-234 -> NO ACEPTA
-hh -> NO ACEPTA
-Alo -> IDENTIFICADOR
-123TURY -> NO ACEPTA
-Blessd -> IDENTIFICADOR
-@Ay -> NO ACEPTA
-@jS -> NO ACEPTA
-@12 -> NO ACEPTA
-!= -> NO ACEPTA
-1+1 -> NO ACEPTA
+- + -> SUMA
+- ++ -> INCREMENTA
+- A -> IDENTIFICADOR
+- Hola123 -> IDENTIFICADOR
+- a1 -> NO ACEPTA
+- ++B -> NO ACEPTA
+- Z9 -> IDENTIFICADOR
+- MANI -> IDENTIFICADOR
+- Mich1 -> IDENTIFICADOR
+- 234 -> NO ACEPTA
+- hh -> NO ACEPTA
+- Alo -> IDENTIFICADOR
+- 123TURY -> NO ACEPTA
+- Blessd -> IDENTIFICADOR
+- @Ay -> NO ACEPTA
+- @jS -> NO ACEPTA
+- @12 -> NO ACEPTA
+- != -> NO ACEPTA
+- 1+1 -> NO ACEPTA
 
 # Ejecucion C
 1. Compilar el programa
