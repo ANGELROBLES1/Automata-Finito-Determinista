@@ -3,7 +3,7 @@
 # Descripcion
 Este proyecto implementa un Automata Finito Determinista (AFD) en dos lenguajes:
 - Python
-- C
+- C.
 El automata evalua cadenas de texto desde un archivo de entrada y determina si son aceptadas o no segun las reglas definidas
 
 # Archivos 
