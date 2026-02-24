@@ -4,7 +4,7 @@
 Este proyecto implementa un Automata Finito Determinista (AFD) en dos lenguajes:
 - Python
 - C
-``El automata evalua cadenas de texto desde un archivo de entrada y determina si son aceptadas o no segun las reglas definidas
+- El automata evalua cadenas de texto desde un archivo de entrada y determina si son aceptadas o no segun las reglas definidas
 
 # Archivos 
 Los siguientes archivos deben estar ubicados en la misma carpeta:
